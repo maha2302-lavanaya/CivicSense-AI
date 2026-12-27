@@ -1,0 +1,37 @@
+{
+  "name": "civicsense-ai",
+  "version": "1.0.0",
+  "description": "CivicSense AI — Smart Community Problem Reporting & Analytics Platform for India",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -k -n api,web -c teal,cyan \"node --watch --no-warnings server/index.js\" \"vite\"",
+    "dev:api": "node --watch --no-warnings server/index.js",
+    "dev:web": "vite",
+    "build": "vite build",
+    "start": "node --no-warnings server/index.js",
+    "seed": "node --no-warnings server/seed.js --force"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "helmet": "^8.0.0",
+    "lucide-react": "^0.469.0",
+    "multer": "^1.4.5-lts.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.1",
+    "recharts": "^2.15.0",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "concurrently": "^9.1.2",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "vite": "^6.0.7"
+  }
+}
