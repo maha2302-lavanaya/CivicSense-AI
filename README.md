@@ -163,8 +163,8 @@ Open `.env` and customize the placeholder values:
 npm run dev
 ```
 
-- **Frontend (Vite):** `http://localhost:5173`
-- **Backend API (Express):** `http://localhost:5000` (proxied automatically via `/api` and `/uploads`)
+- **Frontend (Vite):** `http://localhost:3000`
+- **Backend API (Express):** `http://localhost:8000` (proxied automatically via `/api` and `/uploads`)
 
 On first startup, the server automatically creates `data/civicsense.db` and seeds 64 sample India-wide civic complaints across 20 cities and 9 municipal departments.
 
@@ -175,7 +175,7 @@ npm run build
 npm start
 ```
 
-Express serves both the API and the compiled frontend bundle from `dist/` at `http://localhost:5000`.
+Express serves both the API and the compiled frontend bundle from `dist/` at `http://localhost:8000`.
 
 ### Reset Sample Database
 
