@@ -37,7 +37,7 @@ function loadSessionSecret() {
 }
 
 export const config = {
-  port: Number(process.env.PORT || 5000),
+  port: Number(process.env.PORT || 8000),
   nodeEnv: process.env.NODE_ENV || 'development',
   isProd: process.env.NODE_ENV === 'production',
   dbPath: process.env.DATABASE_PATH || path.join(DATA_DIR, 'civicsense.db'),
@@ -46,7 +46,7 @@ export const config = {
   cookieName: 'civicsense_session',
   geminiApiKey: (process.env.GEMINI_API_KEY || '').trim(),
   geminiModel: (process.env.GEMINI_MODEL || 'gemini-2.0-flash').trim(),
-  corsOrigins: (process.env.CORS_ORIGINS || 'http://localhost:5173,http://127.0.0.1:5173')
+  corsOrigins: (process.env.CORS_ORIGINS || 'http://localhost:3000,http://127.0.0.1:3000')
     .split(',')
     .map((s) => s.trim())
     .filter(Boolean),
